@@ -1,0 +1,11 @@
+# Placeholder: image scanning & signing pipeline
+name: Scan and Sign
+on:
+  workflow_dispatch: {}
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Placeholder
+        run: echo "Scanning and signing steps"

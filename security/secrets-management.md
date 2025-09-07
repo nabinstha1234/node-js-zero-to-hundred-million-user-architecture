@@ -1,0 +1,1 @@
+# Secrets management guidance (placeholder)

@@ -1,0 +1,1 @@
+# Trivy config (placeholder)

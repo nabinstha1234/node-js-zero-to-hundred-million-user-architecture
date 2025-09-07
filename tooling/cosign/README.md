@@ -1,0 +1,1 @@
+# Cosign guidance (placeholder)
